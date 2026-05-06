@@ -1,0 +1,11 @@
+database_path: "lab-tracer.db"
+api_port: "8080"
+log_level: "info"
+detection_rules:
+  - type: "skip_number"
+    description: "Node ID sequence not continuous"
+  - type: "time_backtrack"
+    description: "Node timestamp earlier than parent"
+  - type: "timeout"
+    threshold: "2h"
+    description: "Node interval exceeds threshold"

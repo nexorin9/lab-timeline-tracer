@@ -1,0 +1,46 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+target/
+
+# Test coverage
+coverage/
+*.prof
+
+# Temporary files
+*.tmp
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+.env.example
+
+# Data files (should be mounted as volume)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+*.tar
+*.gz
+*.zip
